@@ -1,46 +1,72 @@
-# Hi there, I'm Yaw Oduro! 👋
+# Hi there, I’m Yaw Oduro Donkor 👋
 
-![Banner Image](your_banner_image_url_here)
+![Profile Views](https://komarev.com/ghpvc/?username=donkoryaw01-lang\&style=flat-square\&color=blue)
 
-## About Me 🚀
+---
 
-I'm a passionate **frontend developer** with experience in **html css javascript**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+## 🚀 About Me
 
-- 🌱 Currently learning: **[front-end development]**
-- 🔭 Working on: **[current projects or side-projects]**
-- 🌍 Languages: **[html, css javascript]**
-- 📫 How to reach me: **[donkoryaw01@gmail.com]**
-- ⚡ Fun fact: **[a fun fact about yourself]**
+I’m **Yaw Oduro Donkor**, currently a **Community Engagement Officer** and an **ALX Software Engineering learner**. I started my software engineering journey because I noticed how the world is rapidly shifting towards tech-driven solutions, and I want to be part of shaping that change.
 
-## My Skills 🧠
+💡 **What inspires me**: I’m motivated by the potential of technology to connect people, solve real problems, and create inclusive opportunities for communities.
+🎯 **My aim**: To build **user-friendly and impactful digital solutions** that empower communities, improve accessibility, and drive meaningful change.
 
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+---
 
-*Replace the above skill badges with your own skills and expertise. To create more badges, use [checkout this repo](https://github.com/alexandresanlim/Badges4-README.md-Profile).*
+## 🛠️ Tech Stack
 
-## Featured Projects 💻
+* **Languages**: HTML5 | CSS3 | JavaScript (Beginner)
+* **Version Control**: Git & GitHub
+* **Currently Learning**: Responsive Web Design, Front-End Frameworks (React), and collaborative coding best practices
 
-### [Project 1 Title](project_1_link)
+---
 
-![Project 1 Screenshot](project_1_screenshot_url)
+## 📂 Featured Projects
 
-**[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
+⚠️ Currently building my first set of projects — stay tuned! 🚧
+(As I progress through ALX, I’ll showcase my best work here.)
 
-### [Project 2 Title](project_2_link)
+---
 
-![Project 2 Screenshot](project_2_screenshot_url)
+## 📚 Learning Journey
 
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
+* 🌱 Actively learning front-end development through **ALX Software Engineering Program**
+* 📖 Practicing with mini-projects, personal websites, and community-driven ideas
+* 🏆 Building a strong foundation in software engineering concepts and collaboration
 
-## Get in Touch 📬
+---
 
-- **[Personal Website / Blog]**(your_website_or_blog_link)
-- **[LinkedIn]**(your_linkedin_profile_link)
-- **[Twitter]**(your_twitter_profile_link)
+## 🤝 Collaboration
 
+I’m open to collaborating on:
 
-# donkoryaw
+* Beginner-friendly front-end projects
+* Community-focused digital tools
+* Open-source initiatives that empower and inspire
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: [donkoryaw01-lang](https://github.com/donkoryaw01-lang)
+* LinkedIn: [Yaw Oduro Donkor](https://www.linkedin.com/in/yaw-oduro-donkor-22420b181)
+* Email: **[donkoryaw01@gmail.com](mailto:donkoryaw01@gmail.com)**
+
+---
+
+## ✨ Quick Stats
+
+![Yaw’s GitHub Stats](https://github-readme-stats.vercel.app/api?username=donkoryaw01-lang\&show_icons=true\&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=donkoryaw01-lang\&layout=compact\&theme=tokyonight)
+
+---
+
+## ✅ To-Do (Profile Growth)
+
+* [ ] Add 3+ personal or ALX projects here
+* [ ] Update learning milestones as I grow
+* [ ] Engage in open-source contributions
+
+---
+
+🌍 *Blending community engagement with technology — building solutions that make an impact.*
